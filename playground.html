@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Playground | Code Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <!-- HEADER & NAVBAR -->
+    <header class="main-header">
+        <div class="logo">
+            <a href="#index.html"><i class="fa-solid fa-code"></i> Code<span>Arena</span></a>
+        </div>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#index.html" class="active">Home</a></li>
+                <li class="dropdown">
+                    <a href="challenges.html">Challenges <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="challenges.html">Daily Challenge</a></li>
+                        <li><a href="challenges.html">Contests</a></li>
+                        <li><a href="challenges.html">Practice</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#courses">Courses <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="web_dev.html">Web Dev</a></li>
+                        <li><a href="python.html">Python</a></li>
+                        <li><a href="DSA.html">DSA</a></li>
+                        <li><a href="AI.html">AI & ML</a></li>
+                    </ul>
+                </li>
+                <li><a href="Leaderboard.html">Leaderboard</a></li>
+                <li><a href="Playground.html">Playground</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+        </nav>
+        <div class="header-auth">
+               <a href="login.html" >Login / Sign Up</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+    <!-- IDE Playground Layout Workspace -->
+    <div class="ide-workspace">
+        
+        <!-- Workspace Panel 1: Left Files & Language Tree -->
+        <aside class="files-panel">
+            <div class="panel-header">
+                <h3>Files Explorer</h3>
+            </div>
+            <div class="lang-selector-box">
+                <label for="lang-select">Language:</label>
+                <select id="lang-select">
+                    <option value="python" selected>Python 3.10</option>
+                    <option value="javascript">JavaScript (Node.js)</option>
+                    <option value="rust">Rust (Edition 2021)</option>
+                    <option value="cpp">C++ 20</option>
+                </select>
+            </div>
+            <ul class="file-tree">
+                <li class="file-item active"><span class="file-ico">🐍</span> arena_compiler.py</li>
+                <li class="file-item"><span class="file-ico">📦</span> requirements.txt</li>
+                <li class="file-item"><span class="file-ico">📝</span> README.md</li>
+            </ul>
+        </aside>
+
+        <!-- Workspace Panel 2: Central Code Editor Terminal -->
+        <main class="editor-panel">
+            <div class="panel-header tab-bar">
+                <div class="active-tab">
+                    <span class="tab-dot py-dot"></span> arena_compiler.py
+                </div>
+                <div class="ide-controls">
+                    <button class="control-btn run-btn">▶ Run Code</button>
+                    <button class="control-btn clear-btn">🧹 Clear</button>
+                </div>
+            </div>
+
+            <!-- Code Input Screen Rows -->
+            <div class="code-container">
+                <div class="line-numbers">
+                    <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+                </div>
+                <div class="code-editor-output">
+<pre><code><span class="keyword">def</span> <span class="function">battle_code</span>(user, level):
+    <span class="keyword">if</span> level &gt;= <span class="number">99</span>:
+        <span class="function">print</span>(<span class="string">f"Welcome {user} to Level {level}! Elite Tier Unlocked."</span>)
+    <span class="keyword">else</span>:
+        <span class="function">print</span>(<span class="string">f"Level Up {user}! Current tier: {level}"</span>)
+    <span class="keyword">return</span> <span class="keyword">True</span>
+
+<span class="comment"># Initiating Arena Matrix Evaluation Node</span>
+<span class="function">battle_code</span>(<span class="string">"You"</span>, <span class="number">99</span>)</code></pre>
+                </div>
+            </div>
+        </main>
+
+        <!-- Workspace Panel 3: Right Terminal Console Output -->
+        <section class="console-panel">
+            <div class="panel-header">
+                <h3>Compilation Output Console</h3>
+            </div>
+            <div class="console-screen">
+                <div class="console-line system-msg">[System] Booting localized sandbox environment...</div>
+                <div class="console-line system-msg">[System] Connecting securely to CodeArena Evaluation Engine...</div>
+                <div class="console-line success-msg">Welcome You to Level 99! Elite Tier Unlocked.</div>
+                <div class="console-line execution-time">Process finished with exit code 0 (Execution time: 42ms)</div>
+            </div>
+        </section>
+
+    </div>
+
+                          <!-- FOOTER  -->
+ <footer class="arena-footer" aria-label="Site footer">
+    <div class="footer-container">
+        <!-- Brand & Newsletter -->
+        <div class="footer-brand-column">
+            <div class="footer-logo">
+                <a href="#home"><i class="fa-solid fa-code"></i> Code<span>Arena</span></a>
+            </div>
+            <p class="footer-description">
+                Practice algorithms, compete in timed coding contests, and build real engineering skills in a fast browser environment.
+            </p>
+            <div class="footer-newsletter">
+                <h4>Weekly Engineering Digest</h4>
+                <form class="newsletter-form" id="newsletterForm">
+                    <label for="newsletterEmail" class="sr-only">Email address</label>
+                    <input
+                        id="newsletterEmail"
+                        type="email"
+                        placeholder="you@domain.com"
+                        required
+                        autocomplete="email"
+                    >
+                    <button type="submit" aria-label="Subscribe to newsletter">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+                <p class="newsletter-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
+            </div>
+        </div>
+
+        <!-- Column 2: Platform -->
+        <div class="footer-links-column">
+            <h4>Platform</h4>
+            <ul>
+                <li><a href="challenges.html"><i class="fa-solid fa-terminal"></i> Challenges &amp; Contests</a></li>
+                <li><a href="#courses"><i class="fa-solid fa-layer-group"></i> Courses</a></li>
+                <li><a href="Playground.html"><i class="fa-solid fa-laptop-code"></i> Code Playground</a></li>
+                <li><a href="Leaderboard.html"><i class="fa-solid fa-trophy"></i> Leaderboard</a></li>
+                <li><a href="pricing.html"><i class="fa-solid fa-tag"></i> Pricing</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3: Resources & Company -->
+        <div class="footer-links-column">
+            <h4>Company</h4>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="#blog">Engineering Blog</a></li>
+                <li><a href="#careers">Careers <span class="badge-hiring">Hiring</span></a></li>
+                <li><a href="#contact">Contact &amp; Teams</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 4: Support & Docs -->
+        <div class="footer-links-column">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#faq">Help Center &amp; FAQ</a></li>
+                <li><a href="#status"><span class="status-indicator-dot" aria-hidden="true"></span> All Systems Operational</a></li>
+                <li><a href="#docs">Documentation</a></li>
+                <li><a href="#security">Security</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-meta-row">
+        <div class="footer-meta-container">
+            <div class="footer-copyright">
+                &copy; 2026 CodeArena. All rights reserved.
+            </div>
+            <div class="footer-social-matrix">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on Discord"><i class="fa-brands fa-discord"></i></a>
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on X"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+            <div class="footer-legal-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="#cookies">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

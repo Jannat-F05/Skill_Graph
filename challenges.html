@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arena Challenges Hub | Code Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER & NAVBAR -->
+    <header class="main-header">
+        <div class="logo">
+            <a href="#index.html"><i class="fa-solid fa-code"></i> Code<span>Arena</span></a>
+        </div>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#index.html" class="active">Home</a></li>
+                <li class="dropdown">
+                    <a href="challenges.html">Challenges <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="challenges.html">Daily Challenge</a></li>
+                        <li><a href="challenges.html">Contests</a></li>
+                        <li><a href="challenges.html">Practice</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#courses">Courses <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="web_dev.html">Web Dev</a></li>
+                        <li><a href="python.html">Python</a></li>
+                        <li><a href="DSA.html">DSA</a></li>
+                        <li><a href="AI.html">AI & ML</a></li>
+                    </ul>
+                </li>
+                <li><a href="Leaderboard.html">Leaderboard</a></li>
+                <li><a href="Playground.html">Playground</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+        </nav>
+        <div class="header-auth">
+               <a href="login.html" >Login / Sign Up</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Grid Content Layer -->
+    <main class="challenges-workspace">
+        
+        <!-- Left Section Area: Main Feeds -->
+        <div class="feed-column">
+            
+            <!-- Tier 1: Daily Arena Challenge Banner -->
+            <section class="daily-hero-banner">
+                <div class="banner-content">
+                    <span class="badge-accent glow-orange">⚡ Daily Target</span>
+                    <h2>Matrix Spiral Inversion</h2>
+                    <p>Traverse an M x N algorithmic matrix clockwise and invert array pointers in place with O(1) space auxiliary limits.</p>
+                    <div class="meta-row">
+                        <span>🎯 XP Reward: <strong>+250 XP</strong></span>
+                        <span>⏱️ Time Remaining: <strong class="timer">14h 22m</strong></span>
+                    </div>
+                </div>
+                <button class="btn-action orange-btn">Engage Node</button>
+            </section>
+
+            <!-- Tier 2: Live Tournament & Contests Grid -->
+            <section class="section-block">
+                <div class="section-title-row">
+                    <h3>Competitive Contests</h3>
+                    <a href="#" class="view-all">View Schedule →</a>
+                </div>
+                <div class="contests-grid">
+                    <!-- Contest 1 -->
+                    <div class="contest-card active-contest">
+                        <div class="contest-status"><span class="pulse-dot"></span> LIVE NOW</div>
+                        <h4>Arena Blitz Tournament #42</h4>
+                        <p class="contest-desc">4 Algorithmic puzzles, 90 minutes. Test stack reference optimizations under strict execution bounds.</p>
+                        <div class="contest-footer">
+                            <span class="competitors">👥 4,821 Coding</span>
+                            <button class="card-btn-action btn-blue">Enter Arena</button>
+                        </div>
+                    </div>
+                    <!-- Contest 2 -->
+                    <div class="contest-card">
+                        <div class="contest-status status-upcoming">⏳ STARTS IN 4 HOURS</div>
+                        <h4>Rust Concurrency Sprint</h4>
+                        <p class="contest-desc">Master memory safety, thread bounds, and arc references over low-latency async challenges.</p>
+                        <div class="contest-footer">
+                            <span class="competitors">👥 1,240 Registered</span>
+                            <button class="card-btn-action btn-muted">Register</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tier 3: Practice Matrix Problem Set List -->
+            <section class="section-block">
+                <div class="section-title-row">
+                    <h3>Practice Repository</h3>
+                    <div class="filter-pills">
+                        <span class="pill active">All Puzzles</span>
+                        <span class="pill">Algorithms</span>
+                        <span class="pill">Data Structures</span>
+                        <span class="pill">Database Nodes</span>
+                    </div>
+                </div>
+
+                <div class="problems-list">
+                    <!-- Problem Item 1 -->
+                    <div class="problem-item">
+                        <div class="prob-title-block">
+                            <span class="difficulty easy">Easy</span>
+                            <h4>Two-Sum Target Mapping Pointer</h4>
+                        </div>
+                        <div class="prob-stats">
+                            <span>Success Rate: <strong>84.2%</strong></span>
+                            <span class="xp-gain">+50 XP</span>
+                            <button class="solve-btn">Solve</button>
+                        </div>
+                    </div>
+                    <!-- Problem Item 2 -->
+                    <div class="problem-item">
+                        <div class="prob-title-block">
+                            <span class="difficulty medium">Medium</span>
+                            <h4>Binary Tree Lowest Ancestor Search</h4>
+                        </div>
+                        <div class="prob-stats">
+                            <span>Success Rate: <strong>51.8%</strong></span>
+                            <span class="xp-gain">+120 XP</span>
+                            <button class="solve-btn">Solve</button>
+                        </div>
+                    </div>
+                    <!-- Problem Item 3 -->
+                    <div class="problem-item">
+                        <div class="prob-title-block">
+                            <span class="difficulty hard">Hard</span>
+                            <h4>K-Way Vector Subsequence Merge Optimizer</h4>
+                        </div>
+                        <div class="prob-stats">
+                            <span>Success Rate: <strong>14.5%</strong></span>
+                            <span class="xp-gain">+300 XP</span>
+                            <button class="solve-btn">Solve</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Right Side Area: Personal Profiling Panel -->
+        <aside class="dashboard-sidebar">
+            <div class="sidebar-widget profile-snapshot">
+                <h3>Arena Standings</h3>
+                <div class="stat-circle-progress">
+                    <span class="level-num">Level 24</span>
+                </div>
+                <div class="quick-metrics">
+                    <div class="metric-box">
+                        <span class="val">184</span>
+                        <span class="lbl">Solved</span>
+                    </div>
+                    <div class="metric-box">
+                        <span class="val">5,240</span>
+                        <span class="lbl">Total XP</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-widget">
+                <h3>Current Streaks</h3>
+                <div class="streak-row">
+                    <span class="flame-ico">🔥</span>
+                    <div class="streak-txt">
+                        <strong>12 Day Grid Burn</strong>
+                        <p>Keep resolving puzzles daily to secure multipliers.</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+    </main>
+    
+    <!--  MAIN CHALLENGES CONTENT  -->
+      <main class="challenges-main">
+        <!-- Hero Banner -->
+        <section class="challenges-hero">
+            <div class="hero-content">
+                <span class="badge-live"><i class="fa-solid fa-bolt"></i> Daily Arena</span>
+                <h1>Daily Coding Challenges</h1>
+                <p>Sharpen your problem-solving speed with fresh algorithmic, data structure, and logic challenges every day.</p>
+            </div>
+            <div class="streak-card">
+                <div class="streak-label">Current Streak</div>
+                <div class="streak-value"><i class="fa-solid fa-fire"></i> 7 Days</div>
+                <div class="streak-sub">Solve today's challenge to keep your streak alive</div>
+            </div>
+        </section>
+
+        <!-- Featured Daily Challenge -->
+        <section class="featured-challenge" aria-labelledby="featured-title">
+            <div class="featured-header">
+                <div>
+                    <span class="tag-featured">Challenge of the Day</span>
+                    <h2 id="featured-title">Longest Substring Without Repeating Characters</h2>
+                </div>
+                <span class="difficulty-pill medium">Medium</span>
+            </div>
+            <p class="featured-desc">
+                Given a string <code>s</code>, find the length of the longest substring without duplicate characters. Aim for an optimal sliding-window solution in <code>O(n)</code> time.
+            </p>
+            <div class="featured-meta">
+                <span><i class="fa-regular fa-clock"></i> Target: 25 mins</span>
+                <span><i class="fa-solid fa-check-circle"></i> Acceptance: 41.8%</span>
+                <span><i class="fa-solid fa-award"></i> +150 XP</span>
+            </div>
+            <div class="featured-actions">
+                <a href="Playground.html?challenge=longest-substring" class="btn-primary">
+                    <i class="fa-solid fa-play"></i> Start Challenge
+                </a>
+                <a href="#challenge-list" class="btn-secondary">Browse All Challenges</a>
+            </div>
+        </section>
+
+        <!-- Filter & Search Controls -->
+        <section id="challenge-list" class="challenges-directory">
+            <div class="directory-toolbar">
+                <div class="filter-tabs" role="tablist" aria-label="Filter by difficulty">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="easy">Easy</button>
+                    <button class="filter-btn" data-filter="medium">Medium</button>
+                    <button class="filter-btn" data-filter="hard">Hard</button>
+                </div>
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="search" id="challengeSearch" placeholder="Search challenges or topics...">
+                </div>
+            </div>
+
+            <!-- Challenge Cards Grid -->
+            <div class="challenge-grid" id="challengeGrid">
+                <article class="challenge-card" data-difficulty="easy" data-title="two sum hash map array">
+                    <div class="card-top">
+                        <span class="difficulty-pill easy">Easy</span>
+                        <span class="xp-label">+50 XP</span>
+                    </div>
+                    <h3>Two Sum</h3>
+                    <p>Return indices of the two numbers in an array that add up to a specific target.</p>
+                    <div class="card-tags">
+                        <span>Arrays</span>
+                        <span>Hash Map</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="acceptance">Acceptance: 54.2%</span>
+                        <a href="Playground.html?challenge=two-sum" class="btn-solve">Solve</a>
+                    </div>
+                </article>
+
+                <article class="challenge-card" data-difficulty="easy" data-title="valid parentheses stack string">
+                    <div class="card-top">
+                        <span class="difficulty-pill easy">Easy</span>
+                        <span class="xp-label">+60 XP</span>
+                    </div>
+                    <h3>Valid Parentheses</h3>
+                    <p>Determine if an input string containing brackets is closed in the correct order.</p>
+                    <div class="card-tags">
+                        <span>Stack</span>
+                        <span>Strings</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="acceptance">Acceptance: 48.9%</span>
+                        <a href="Playground.html?challenge=valid-parentheses" class="btn-solve">Solve</a>
+                    </div>
+                </article>
+
+                <article class="challenge-card" data-difficulty="medium" data-title="lru cache hash map doubly linked list design">
+                    <div class="card-top">
+                        <span class="difficulty-pill medium">Medium</span>
+                        <span class="xp-label">+140 XP</span>
+                    </div>
+                    <h3>LRU Cache Design</h3>
+                    <p>Implement a Least Recently Used cache supporting <code>get</code> and <code>put</code> in <code>O(1)</code> time.</p>
+                    <div class="card-tags">
+                        <span>Design</span>
+                        <span>Linked List</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="acceptance">Acceptance: 43.1%</span>
+                        <a href="Playground.html?challenge=lru-cache" class="btn-solve">Solve</a>
+                    </div>
+                </article>
+
+                <article class="challenge-card" data-difficulty="medium" data-title="group anagrams hash map sorting string">
+                    <div class="card-top">
+                        <span class="difficulty-pill medium">Medium</span>
+                        <span class="xp-label">+120 XP</span>
+                    </div>
+                    <h3>Group Anagrams</h3>
+                    <p>Group strings that are anagrams of each other into separate collections.</p>
+                    <div class="card-tags">
+                        <span>Strings</span>
+                        <span>Hash Map</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="acceptance">Acceptance: 67.5%</span>
+                        <a href="Playground.html?challenge=group-anagrams" class="btn-solve">Solve</a>
+                    </div>
+                </article>
+
+                <article class="challenge-card" data-difficulty="hard" data-title="invert binary tree recursion bfs dfs tree">
+                    <div class="card-top">
+                        <span class="difficulty-pill hard">Hard</span>
+                        <span class="xp-label">+220 XP</span>
+                    </div>
+                    <h3>Invert Binary Tree</h3>
+                    <p>Mirror a binary tree across its root while keeping traversal overhead minimal.</p>
+                    <div class="card-tags">
+                        <span>Trees</span>
+                        <span>Recursion</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="acceptance">Acceptance: 38.4%</span>
+                        <a href="Playground.html?challenge=invert-binary-tree" class="btn-solve">Solve</a>
+                    </div>
+                </article>
+
+                <article class="challenge-card" data-difficulty="hard" data-title="merge k sorted lists heap divide and conquer linked list">
+                    <div class="card-top">
+                        <span class="difficulty-pill hard">Hard</span>
+                        <span class="xp-label">+250 XP</span>
+                    </div>
+                    <h3>Merge K Sorted Lists</h3>
+                    <p>Merge <code>k</code> sorted linked lists into one sorted list efficiently.</p>
+                    <div class="card-tags">
+                        <span>Heap</span>
+                        <span>Linked List</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="acceptance">Acceptance: 34.7%</span>
+                        <a href="Playground.html?challenge=merge-k-lists" class="btn-solve">Solve</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!--  CONTESTS AND PRACTICE SECTION -->
+      <main class="cp-wrapper">
+
+        <!-- CONTESTS SECTION -->
+        <section id="contests" class="cp-section" aria-labelledby="contests-heading">
+            <div class="section-top">
+                <div>
+                    <span class="section-tag"><i class="fa-solid fa-trophy"></i> Live &amp; Upcoming</span>
+                    <h2 id="contests-heading">Coding Contests</h2>
+                    <p>Compete in timed algorithmic rounds, climb global ratings, and win arena badges.</p>
+                </div>
+                <a href="#past-contests" class="link-subtle">View Past Contests <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="contests-grid">
+                <!-- Live Contest Card -->
+                <article class="contest-card live">
+                    <div class="contest-status-row">
+                        <span class="status-badge live-dot">Live Now</span>
+                        <span class="contest-duration"><i class="fa-regular fa-clock"></i> 1h 42m remaining</span>
+                    </div>
+                    <h3>CodeArena Weekly Sprint #48</h3>
+                    <p>4 algorithmic problems ranging from array manipulation to dynamic programming. Rated for all divisions.</p>
+                    <div class="contest-stats">
+                        <span><i class="fa-solid fa-users"></i> 3,840 Registered</span>
+                        <span><i class="fa-solid fa-medal"></i> +500 Max XP</span>
+                    </div>
+                    <a href="Playground.html?contest=weekly-48" class="btn-contest btn-live">Enter Contest</a>
+                </article>
+
+                <!-- Upcoming Contest Card 1 -->
+                <article class="contest-card">
+                    <div class="contest-status-row">
+                        <span class="status-badge upcoming">Upcoming</span>
+                        <span class="contest-duration"><i class="fa-regular fa-calendar"></i> Sat, 8:00 PM UTC</span>
+                    </div>
+                    <h3>Biweekly Systems &amp; Algorithms Cup</h3>
+                    <p>90-minute speed round focused on graph traversal, shortest paths, and greedy optimization.</p>
+                    <div class="contest-stats">
+                        <span><i class="fa-solid fa-users"></i> 1,920 Registered</span>
+                        <span><i class="fa-solid fa-medal"></i> +750 Max XP</span>
+                    </div>
+                    <button type="button" class="btn-contest btn-register" data-registered="false">Register Now</button>
+                </article>
+
+                <!-- Upcoming Contest Card 2 -->
+                <article class="contest-card">
+                    <div class="contest-status-row">
+                        <span class="status-badge upcoming">Upcoming</span>
+                        <span class="contest-duration"><i class="fa-regular fa-calendar"></i> Wed, 6:00 PM UTC</span>
+                    </div>
+                    <h3>Rookie Arena: Fast Track #19</h3>
+                    <p>Beginner-friendly 60-minute contest built for developers sharpening fundamentals and clean syntax.</p>
+                    <div class="contest-stats">
+                        <span><i class="fa-solid fa-users"></i> 2,415 Registered</span>
+                        <span><i class="fa-solid fa-medal"></i> +300 Max XP</span>
+                    </div>
+                    <button type="button" class="btn-contest btn-register" data-registered="false">Register Now</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- PRACTICE SECTION -->
+        <section id="practice" class="cp-section" aria-labelledby="practice-heading">
+            <div class="section-top">
+                <div>
+                    <span class="section-tag"><i class="fa-solid fa-layer-group"></i> Topic Tracks</span>
+                    <h2 id="practice-heading">Structured Practice</h2>
+                    <p>Master core computer science patterns at your own pace with curated problem sets.</p>
+                </div>
+                <div class="topic-filters" role="tablist" aria-label="Filter practice tracks">
+                    <button type="button" class="topic-btn active" data-category="all">All Topics</button>
+                    <button type="button" class="topic-btn" data-category="dsa">DSA</button>
+                    <button type="button" class="topic-btn" data-category="web">Web &amp; APIs</button>
+                    <button type="button" class="topic-btn" data-category="dp">Dynamic Programming</button>
+                </div>
+            </div>
+
+            <div class="practice-grid">
+                <article class="practice-card" data-category="dsa">
+                    <div class="practice-icon"><i class="fa-solid fa-table-cells"></i></div>
+                    <div class="practice-body">
+                        <div class="practice-head">
+                            <h3>Arrays &amp; Hashing</h3>
+                            <span class="problem-count">24 Problems</span>
+                        </div>
+                        <p>Two-pointer scans, prefix sums, frequency maps, and sliding window patterns.</p>
+                        <div class="progress-wrap">
+                            <div class="progress-info">
+                                <span>Progress</span>
+                                <span>16 / 24 Solved</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 67%;"></div>
+                            </div>
+                        </div>
+                        <a href="Playground.html?track=arrays-hashing" class="btn-practice">Continue Practice</a>
+                    </div>
+                </article>
+
+                <article class="practice-card" data-category="dsa">
+                    <div class="practice-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                    <div class="practice-body">
+                        <div class="practice-head">
+                            <h3>Trees &amp; Graphs</h3>
+                            <span class="problem-count">30 Problems</span>
+                        </div>
+                        <p>BFS, DFS, topological sorting, binary search trees, and shortest-path algorithms.</p>
+                        <div class="progress-wrap">
+                            <div class="progress-info">
+                                <span>Progress</span>
+                                <span>9 / 30 Solved</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 30%;"></div>
+                            </div>
+                        </div>
+                        <a href="Playground.html?track=trees-graphs" class="btn-practice">Continue Practice</a>
+                    </div>
+                </article>
+
+                <article class="practice-card" data-category="dp">
+                    <div class="practice-icon"><i class="fa-solid fa-cubes"></i></div>
+                    <div class="practice-body">
+                        <div class="practice-head">
+                            <h3>Dynamic Programming</h3>
+                            <span class="problem-count">20 Problems</span>
+                        </div>
+                        <p>Memoization, tabulation, knapsack variants, and state-transition optimization.</p>
+                        <div class="progress-wrap">
+                            <div class="progress-info">
+                                <span>Progress</span>
+                                <span>4 / 20 Solved</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 20%;"></div>
+                            </div>
+                        </div>
+                        <a href="Playground.html?track=dynamic-programming" class="btn-practice">Start Track</a>
+                    </div>
+                </article>
+
+                <article class="practice-card" data-category="web">
+                    <div class="practice-icon"><i class="fa-solid fa-server"></i></div>
+                    <div class="practice-body">
+                        <div class="practice-head">
+                            <h3>Async JS &amp; API Design</h3>
+                            <span class="problem-count">18 Problems</span>
+                        </div>
+                        <p>Promise batching, rate limiters, debouncing, and JSON payload transformations.</p>
+                        <div class="progress-wrap">
+                            <div class="progress-info">
+                                <span>Progress</span>
+                                <span>12 / 18 Solved</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 67%;"></div>
+                            </div>
+                        </div>
+                        <a href="Playground.html" class="btn-practice">Continue Practice</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+                           <!-- FOOTER  -->
+ <footer class="arena-footer" aria-label="Site footer">
+    <div class="footer-container">
+        <!-- Brand & Newsletter -->
+        <div class="footer-brand-column">
+            <div class="footer-logo">
+                <a href="#home"><i class="fa-solid fa-code"></i> Code<span>Arena</span></a>
+            </div>
+            <p class="footer-description">
+                Practice algorithms, compete in timed coding contests, and build real engineering skills in a fast browser environment.
+            </p>
+            <div class="footer-newsletter">
+                <h4>Weekly Engineering Digest</h4>
+                <form class="newsletter-form" id="newsletterForm">
+                    <label for="newsletterEmail" class="sr-only">Email address</label>
+                    <input
+                        id="newsletterEmail"
+                        type="email"
+                        placeholder="you@domain.com"
+                        required
+                        autocomplete="email"
+                    >
+                    <button type="submit" aria-label="Subscribe to newsletter">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+                <p class="newsletter-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
+            </div>
+        </div>
+
+        <!-- Column 2: Platform -->
+        <div class="footer-links-column">
+            <h4>Platform</h4>
+            <ul>
+                <li><a href="challenges.html"><i class="fa-solid fa-terminal"></i> Challenges &amp; Contests</a></li>
+                <li><a href="#courses"><i class="fa-solid fa-layer-group"></i> Courses</a></li>
+                <li><a href="Playground.html"><i class="fa-solid fa-laptop-code"></i> Code Playground</a></li>
+                <li><a href="Leaderboard.html"><i class="fa-solid fa-trophy"></i> Leaderboard</a></li>
+                <li><a href="pricing.html"><i class="fa-solid fa-tag"></i> Pricing</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3: Resources & Company -->
+        <div class="footer-links-column">
+            <h4>Company</h4>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="#blog">Engineering Blog</a></li>
+                <li><a href="#careers">Careers <span class="badge-hiring">Hiring</span></a></li>
+                <li><a href="#contact">Contact &amp; Teams</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 4: Support & Docs -->
+        <div class="footer-links-column">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#faq">Help Center &amp; FAQ</a></li>
+                <li><a href="#status"><span class="status-indicator-dot" aria-hidden="true"></span> All Systems Operational</a></li>
+                <li><a href="#docs">Documentation</a></li>
+                <li><a href="#security">Security</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-meta-row">
+        <div class="footer-meta-container">
+            <div class="footer-copyright">
+                &copy; 2026 CodeArena. All rights reserved.
+            </div>
+            <div class="footer-social-matrix">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on Discord"><i class="fa-brands fa-discord"></i></a>
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on X"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+            <div class="footer-legal-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="#cookies">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

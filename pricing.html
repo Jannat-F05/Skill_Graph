@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans | Code Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+          
+    <!-- HEADER & NAVBAR -->
+    <header class="main-header">
+        <div class="logo">
+            <a href="#index.html"><i class="fa-solid fa-code"></i> Code<span>Arena</span></a>
+        </div>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#index.html" class="active">Home</a></li>
+                <li class="dropdown">
+                    <a href="challenges.html">Challenges <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="challenges.html">Daily Challenge</a></li>
+                        <li><a href="challenges.html">Contests</a></li>
+                        <li><a href="challenges.html">Practice</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#courses">Courses <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="web_dev.html">Web Dev</a></li>
+                        <li><a href="python.html">Python</a></li>
+                        <li><a href="DSA.html">DSA</a></li>
+                        <li><a href="AI.html">AI & ML</a></li>
+                    </ul>
+                </li>
+                <li><a href="Leaderboard.html">Leaderboard</a></li>
+                <li><a href="Playground.html">Playground</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+        </nav>
+        <div class="header-auth">
+                <a href="login.html" >Login / Sign Up</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+    <!-- Pricing Area Wrapper -->
+    <main class="pricing-workspace">
+        <div class="pricing-header">
+            <h2>Choose Your <span>Arena Tier</span></h2>
+            <p>Unlock advanced automated compilers, competitive league paths, and live masterclass repositories tailored to your scale.</p>
+        </div>
+
+        <!-- Pricing Cards Layout Grid -->
+        <div class="pricing-grid">
+            
+            <!-- Tier 1: Free Sandbox -->
+            <div class="tier-card">
+                <div class="tier-type">Sandbox</div>
+                <div class="tier-price">$0<span class="period">/mo</span></div>
+                <p class="tier-summary">Perfect for entry-level developers testing basic algorithmic variables.</p>
+                <hr class="divider">
+                <ul class="perk-list">
+                    <li><span class="bullet-check">✓</span> 50+ Core Algorithms</li>
+                    <li><span class="bullet-check">✓</span> Public Forum Access</li>
+                    <li><span class="bullet-check">✓</span> Basic Web Editor UI</li>
+                    <li class="blocked"><span class="bullet-cross">✕</span> Automated Code Reviews</li>
+                    <li class="blocked"><span class="bullet-cross">✕</span> Dedicated Server Sandboxes</li>
+                </ul>
+                <button class="btn-action tier-btn-muted">Start Coding Free</button>
+            </div>
+
+            <!-- Tier 2: Battle Pass (Popular) -->
+            <div class="tier-card featured-tier">
+                <div class="popular-ribbon">Most Popular</div>
+                <div class="tier-type">Battle Pass</div>
+                <div class="tier-price">$19<span class="period">/mo</span></div>
+                <p class="tier-summary">Designed for climbing ranks, automated feedback, and league matching.</p>
+                <hr class="divider">
+                <ul class="perk-list">
+                    <li><span class="bullet-check">✓</span> Unlimited Arena Challenges</li>
+                    <li><span class="bullet-check">✓</span> AI Assistant Integration</li>
+                    <li><span class="bullet-check">✓</span> Premium Guild Badges</li>
+                    <li><span class="bullet-check">✓</span> Priority Sandbox Runtimes</li>
+                    <li class="blocked"><span class="bullet-cross">✕</span> 1-on-1 Expert Debugging</li>
+                </ul>
+                <button class="btn-action tier-btn-glowing">Unlock Battle Pass</button>
+            </div>
+
+            <!-- Tier 3: Elite Node -->
+            <div class="tier-card">
+                <div class="tier-type">Elite Node</div>
+                <div class="tier-price">$49<span class="period">/mo</span></div>
+                <p class="tier-summary">Built for team leaders, enterprises, and ultimate tech optimization.</p>
+                <hr class="divider">
+                <ul class="perk-list">
+                    <li><span class="bullet-check">✓</span> Full Course Catalogue Access</li>
+                    <li><span class="bullet-check">✓</span> Private Enterprise Guilds</li>
+                    <li><span class="bullet-check">✓</span> Multi-language Dedicated Nodes</li>
+                    <li><span class="bullet-check">✓</span> 1-on-1 Expert Debugging</li>
+                    <li><span class="bullet-check">✓</span> Verified Placement Badges</li>
+                </ul>
+                <button class="btn-action tier-btn-muted">Deploy Elite Node</button>
+            </div>
+
+        </div>
+    </main>
+          
+                <!-- FOOTER -->
+<footer class="arena-footer" aria-label="Site footer">
+    <div class="footer-container">
+        <!-- Brand & Newsletter -->
+        <div class="footer-brand-column">
+            <div class="footer-logo">
+                <a href="#home"><i class="fa-solid fa-code"></i> Code<span>Arena</span></a>
+            </div>
+            <p class="footer-description">
+                Practice algorithms, compete in timed coding contests, and build real engineering skills in a fast browser environment.
+            </p>
+            <div class="footer-newsletter">
+                <h4>Weekly Engineering Digest</h4>
+                <form class="newsletter-form" id="newsletterForm">
+                    <label for="newsletterEmail" class="sr-only">Email address</label>
+                    <input
+                        id="newsletterEmail"
+                        type="email"
+                        placeholder="you@domain.com"
+                        required
+                        autocomplete="email"
+                    >
+                    <button type="submit" aria-label="Subscribe to newsletter">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+                <p class="newsletter-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
+            </div>
+        </div>
+
+        <!-- Column 2: Platform -->
+        <div class="footer-links-column">
+            <h4>Platform</h4>
+            <ul>
+                <li><a href="challenges.html"><i class="fa-solid fa-terminal"></i> Challenges &amp; Contests</a></li>
+                <li><a href="#courses"><i class="fa-solid fa-layer-group"></i> Courses</a></li>
+                <li><a href="Playground.html"><i class="fa-solid fa-laptop-code"></i> Code Playground</a></li>
+                <li><a href="Leaderboard.html"><i class="fa-solid fa-trophy"></i> Leaderboard</a></li>
+                <li><a href="pricing.html"><i class="fa-solid fa-tag"></i> Pricing</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3: Resources & Company -->
+        <div class="footer-links-column">
+            <h4>Company</h4>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="#blog">Engineering Blog</a></li>
+                <li><a href="#careers">Careers <span class="badge-hiring">Hiring</span></a></li>
+                <li><a href="#contact">Contact &amp; Teams</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 4: Support & Docs -->
+        <div class="footer-links-column">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#faq">Help Center &amp; FAQ</a></li>
+                <li><a href="#status"><span class="status-indicator-dot" aria-hidden="true"></span> All Systems Operational</a></li>
+                <li><a href="#docs">Documentation</a></li>
+                <li><a href="#security">Security</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-meta-row">
+        <div class="footer-meta-container">
+            <div class="footer-copyright">
+                &copy; 2026 CodeArena. All rights reserved.
+            </div>
+            <div class="footer-social-matrix">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on Discord"><i class="fa-brands fa-discord"></i></a>
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on X"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+            <div class="footer-legal-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="#cookies">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

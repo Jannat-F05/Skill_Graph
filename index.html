@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeArena - Elite Coding Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER & NAVBAR -->
+    <header class="main-header">
+        <div class="logo">
+            <a href="#index.html"><i class="fa-solid fa-code"></i> Code<span>Arena</span></a>
+        </div>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#index.html" class="active">Home</a></li>
+                <li class="dropdown">
+                    <a href="challenges.html">Challenges <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="daily challenges.html">Daily Challenge</a></li>
+                        <li><a href="contests.html">Contests</a></li>
+                        <li><a href="practice.html">Practice</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#courses">Courses <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="web_dev.html">Web Dev</a></li>
+                        <li><a href="python.html">Python</a></li>
+                        <li><a href="DSA.html">DSA</a></li>
+                        <li><a href="AI.html">AI & ML</a></li>
+                    </ul>
+                </li>
+                <li><a href="Leaderboard.html">Leaderboard</a></li>
+                <li><a href="Playground.html">Playground</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+        </nav>
+        <div class="header-auth">
+           <a href="login.html" >Login / Sign Up</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main id="main-content">
+        
+        <!-- HERO SECTION -->
+        <section id="home" class="page-section active-section">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <h1>Level Up Your <span class="highlight">Coding Skills</span> Against the World</h1>
+                    <p>Join CodeArena to build, compete, learn, and conquer coding challenges in real-time. The playground is yours.</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary" onclick="switchPage('playground')">Start Coding Free</button>
+                        <button class="btn-secondary" onclick="switchPage('challenges')">Explore Challenges</button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="code-terminal">
+                        <div class="terminal-header">
+                            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                            <span class="terminal-title">arena_compiler.py</span>
+                        </div>
+                        <pre><code><span class="keyword">def</span> <span class="function">battle_code</span>(user, level):
+    <span class="keyword">print</span>(f<span class="string">"Welcome {user} to Level {level}!"</span>)
+    <span class="keyword">return</span> <span class="keyword">True</span>
+
+battle_code(<span class="string">"You"</span>, <span class="number">99</span>)</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHALLENGES PAGE / PRODUCT CARDS -->
+        <section id="challenges" class="page-section">
+            <div class="section-header">
+                <h2>Active Arenas & Challenges</h2>
+                <p>Choose your battlefield and test your engineering limits.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card challenge-card">
+                    <div class="card-badge hard">Hard</div>
+                    <h3>Invert Binary Tree</h3>
+                    <p>Classic algorithmic paradigm challenge. Optimize for O(N) time complexity.</p>
+                    <div class="card-meta"><span><i class="fa-solid fa-users"></i> 12.4k Solved</span></div>
+                    <button class="btn-card" onclick="switchPage('playground')">Solve Now</button>
+                </div>
+                <div class="card challenge-card">
+                    <div class="card-badge medium">Medium</div>
+                    <h3>LRU Cache Design</h3>
+                    <p>Design and implement a data structure for Least Recently Used (LRU) cache.</p>
+                    <div class="card-meta"><span><i class="fa-solid fa-users"></i> 24.1k Solved</span></div>
+                    <button class="btn-card" onclick="switchPage('playground')">Solve Now</button>
+                </div>
+                <div class="card challenge-card">
+                    <div class="card-badge easy">Easy</div>
+                    <h3>Two Sum Problem</h3>
+                    <p>Find two numbers such that they add up to a specific target number.</p>
+                    <div class="card-meta"><span><i class="fa-solid fa-users"></i> 95.8k Solved</span></div>
+                    <button class="btn-card" onclick="switchPage('playground')">Solve Now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- COURSES PAGE -->
+        <section id="courses" class="page-section">
+            <div class="section-header">
+                <h2>Master Premium Masterclasses</h2>
+                <p>Engineered curricula to take you from syntax novice to systems architect.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card course-card">
+                    <img src="https://unsplash.com" alt="Web Dev">
+                    <div class="course-content">
+                        <h3>Full-Stack Next.js Architect</h3>
+                        <p>Learn concurrent rendering, state distribution, and edge deployments.</p>
+                        <div class="course-price">$149.00</div>
+                        <button class="btn-card" onclick="addToCart('Full-Stack Next.js Architect', 149)">Buy Course</button>
+                    </div>
+                </div>
+                <div class="card course-card">
+                    <img src="https://unsplash.com" alt="Python">
+                    <div class="course-content">
+                        <h3>Advanced Python & Architecture</h3>
+                        <p>Deep dive into async patterns, metaprogramming, and custom decorators.</p>
+                        <div class="course-price">$129.00</div>
+                        <button class="btn-card" onclick="addToCart('Advanced Python & Architecture', 129)">Buy Course</button>
+                    </div>
+                </div>
+                <div class="card course-card">
+                    <img src="https://unsplash.com" alt="DSA">
+                    <div class="course-content">
+                        <h3>Data Structures & Competitive Mastery</h3>
+                        <p>Perfect patterns for graph traversal, dynamic programming, and trees.</p>
+                        <div class="course-price">$199.00</div>
+                        <button class="btn-card" onclick="addToCart('Data Structures & Competitive Mastery', 199)">Buy Course</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEADERBOARD PAGE -->
+        <section id="leaderboard" class="page-section">
+            <div class="section-header">
+                <h2>Global Arena Standings</h2>
+                <p>Top execution and performance masters of the current arena season.</p>
+            </div>
+            <div class="leaderboard-table-container">
+                <table class="leaderboard-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Coder</th>
+                            <th>Score</th>
+                            <th>Solved</th>
+                            <th>Badges</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fa-solid fa-trophy gold"></i> 1</td>
+                            <td><strong>alex_codes</strong></td>
+                            <td>14,890</td>
+                            <td>642</td>
+                            <td><span class="badge-tag">Grandmaster</span></td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-trophy silver"></i> 2</td>
+                            <td><strong>binary_wizard</strong></td>
+                            <td>13,420</td>
+                            <td>590</td>
+                            <td><span class="badge-tag">Master</span></td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-trophy bronze"></i> 3</td>
+                            <td><strong>dev_guru</strong></td>
+                            <td>12,110</td>
+                            <td>512</td>
+                            <td><span class="badge-tag">Master</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+             <!-- FOOTER  -->
+<footer class="arena-footer" aria-label="Site footer">
+    <div class="footer-container">
+        <!-- Brand & Newsletter -->
+        <div class="footer-brand-column">
+            <div class="footer-logo">
+                <a href="#home"><i class="fa-solid fa-code"></i> Code<span>Arena</span></a>
+            </div>
+            <p class="footer-description">
+                Practice algorithms, compete in timed coding contests, and build real engineering skills in a fast browser environment.
+            </p>
+            <div class="footer-newsletter">
+                <h4>Weekly Engineering Digest</h4>
+                <form class="newsletter-form" id="newsletterForm">
+                    <label for="newsletterEmail" class="sr-only">Email address</label>
+                    <input
+                        id="newsletterEmail"
+                        type="email"
+                        placeholder="you@domain.com"
+                        required
+                        autocomplete="email"
+                    >
+                    <button type="submit" aria-label="Subscribe to newsletter">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+                <p class="newsletter-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
+            </div>
+        </div>
+
+        <!-- Column 2: Platform -->
+        <div class="footer-links-column">
+            <h4>Platform</h4>
+            <ul>
+                <li><a href="challenges.html"><i class="fa-solid fa-terminal"></i> Challenges &amp; Contests</a></li>
+                <li><a href="#courses"><i class="fa-solid fa-layer-group"></i> Courses</a></li>
+                <li><a href="Playground.html"><i class="fa-solid fa-laptop-code"></i> Code Playground</a></li>
+                <li><a href="Leaderboard.html"><i class="fa-solid fa-trophy"></i> Leaderboard</a></li>
+                <li><a href="pricing.html"><i class="fa-solid fa-tag"></i> Pricing</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3: Resources & Company -->
+        <div class="footer-links-column">
+            <h4>Company</h4>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="#blog">Engineering Blog</a></li>
+                <li><a href="#careers">Careers <span class="badge-hiring">Hiring</span></a></li>
+                <li><a href="#contact">Contact &amp; Teams</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 4: Support & Docs -->
+        <div class="footer-links-column">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#faq">Help Center &amp; FAQ</a></li>
+                <li><a href="#status"><span class="status-indicator-dot" aria-hidden="true"></span> All Systems Operational</a></li>
+                <li><a href="#docs">Documentation</a></li>
+                <li><a href="#security">Security</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-meta-row">
+        <div class="footer-meta-container">
+            <div class="footer-copyright">
+                &copy; 2026 CodeArena. All rights reserved.
+            </div>
+            <div class="footer-social-matrix">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on Discord"><i class="fa-brands fa-discord"></i></a>
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on X"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+            <div class="footer-legal-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="#cookies">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

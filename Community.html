@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Hub | Code Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER & NAVBAR -->
+    <header class="main-header">
+        <div class="logo">
+            <a href="#index.html"><i class="fa-solid fa-code"></i> Code<span>Arena</span></a>
+        </div>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#index.html" class="active">Home</a></li>
+                <li class="dropdown">
+                    <a href="challenges.html">Challenges <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="challenges.html">Daily Challenge</a></li>
+                        <li><a href="challenges.html">Contests</a></li>
+                        <li><a href="challenges.html">Practice</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#courses">Courses <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="web_dev.html">Web Dev</a></li>
+                        <li><a href="python.html">Python</a></li>
+                        <li><a href="DSA.html">DSA</a></li>
+                        <li><a href="AI.html">AI & ML</a></li>
+                    </ul>
+                </li>
+                <li><a href="Leaderboard.html">Leaderboard</a></li>
+                <li><a href="Playground.html">Playground</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+        </nav>
+        <div class="header-auth">
+               <a href="login.html" >Login / Sign Up</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+    <!-- Main Layout Container -->
+    <div class="community-grid">
+        
+        <!-- Left Sidebar: Filters & Categories -->
+        <aside class="sidebar">
+            <button class="btn-primary">New Discussion</button>
+            <div class="sidebar-section">
+                <h3>Feeds</h3>
+                <ul class="side-menu">
+                    <li class="active"><span class="icon">💬</span> All Discussions</li>
+                    <li><span class="icon">🔥</span> Popular This Week</li>
+                    <li><span class="icon">📣</span> Announcements</li>
+                </ul>
+            </div>
+            <div class="sidebar-section">
+                <h3>Filter by Language</h3>
+                <div class="tag-cloud">
+                    <span class="lang-tag">python</span>
+                    <span class="lang-tag">javascript</span>
+                    <span class="lang-tag">cpp</span>
+                    <span class="lang-tag">rust</span>
+                    <span class="lang-tag">sql</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Center: Interactive Forum Stream -->
+        <main class="forum-stream">
+            <div class="stream-header">
+                <h2>Active <span>Discussions</span></h2>
+                <div class="search-box">
+                    <input type="text" placeholder="Search topics, questions, or tags...">
+                </div>
+            </div>
+
+            <!-- Post Card 1 -->
+            <article class="post-card">
+                <div class="vote-panel">
+                    <button class="vote-btn">▲</button>
+                    <span class="vote-count">42</span>
+                    <button class="vote-btn">▼</button>
+                </div>
+                <div class="post-content">
+                    <span class="lang-label label-python">python</span>
+                    <h3><a href="#">Optimizing nested loops for the "Matrix Paths" optimization challenge?</a></h3>
+                    <p>I'm hitting a Time Limit Exceeded (TLE) error on test case #14. Has anyone optimized the dynamic programming matrix space complexity from O(M*N) down to O(N)? Here is a snapshot of my block structure...</p>
+                    <div class="post-meta">
+                        <span class="user-info">👤 Dev_Alchemist</span>
+                        <span class="time-stamp">• 2 hours ago</span>
+                        <span class="replies-count">💬 15 replies</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Post Card 2 -->
+            <article class="post-card">
+                <div class="vote-panel">
+                    <button class="vote-btn">▲</button>
+                    <span class="vote-count">29</span>
+                    <button class="vote-btn">▼</button>
+                </div>
+                <div class="post-content">
+                    <span class="lang-label label-rust">rust</span>
+                    <h3><a href="#">Why does memory handling behavior differ here between arrays and vectors?</a></h3>
+                    <p>I am working through the Arena memory constraints module. My compiler throws lifetime ownership issues when running tests against localized slice arrays. Any tips on passing references correctly inside the thread stack?</p>
+                    <div class="post-meta">
+                        <span class="user-info">👤 Rustic_Coder</span>
+                        <span class="time-stamp">• 5 hours ago</span>
+                        <span class="replies-count">💬 8 replies</span>
+                    </div>
+                </div>
+            </article>
+        </main>
+
+        <!-- Right Sidebar: Active Stats Panel -->
+        <aside class="stats-panel">
+            <div class="widget-card text-center">
+                <h4>Arena Guild Hub</h4>
+                <div class="metric-row">
+                    <div class="metric">
+                        <span class="num">12.4k</span>
+                        <span class="label">Online Now</span>
+                    </div>
+                    <div class="metric">
+                        <span class="num">485k</span>
+                        <span class="label">Total Devs</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="widget-card">
+                <h4>Top Weekly Contributors</h4>
+                <ul class="contributor-list">
+                    <li>
+                        <span class="badge yellow">1</span>
+                        <strong>SyntaxSamurai</strong>
+                        <span class="xp">+1,240 XP</span>
+                    </li>
+                    <li>
+                        <span class="badge gray">2</span>
+                        <strong>BitCrusher</strong>
+                        <span class="xp">+980 XP</span>
+                    </li>
+                    <li>
+                        <span class="badge bronze">3</span>
+                        <strong>AlgoRhythm</strong>
+                        <span class="xp">+850 XP</span>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+    </div>
+    
+                   <!-- FOOTER  -->
+ <footer class="arena-footer" aria-label="Site footer">
+    <div class="footer-container">
+        <!-- Brand & Newsletter -->
+        <div class="footer-brand-column">
+            <div class="footer-logo">
+                <a href="#home"><i class="fa-solid fa-code"></i> Code<span>Arena</span></a>
+            </div>
+            <p class="footer-description">
+                Practice algorithms, compete in timed coding contests, and build real engineering skills in a fast browser environment.
+            </p>
+            <div class="footer-newsletter">
+                <h4>Weekly Engineering Digest</h4>
+                <form class="newsletter-form" id="newsletterForm">
+                    <label for="newsletterEmail" class="sr-only">Email address</label>
+                    <input
+                        id="newsletterEmail"
+                        type="email"
+                        placeholder="you@domain.com"
+                        required
+                        autocomplete="email"
+                    >
+                    <button type="submit" aria-label="Subscribe to newsletter">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+                <p class="newsletter-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
+            </div>
+        </div>
+
+        <!-- Column 2: Platform -->
+        <div class="footer-links-column">
+            <h4>Platform</h4>
+            <ul>
+                <li><a href="challenges.html"><i class="fa-solid fa-terminal"></i> Challenges &amp; Contests</a></li>
+                <li><a href="#courses"><i class="fa-solid fa-layer-group"></i> Courses</a></li>
+                <li><a href="Playground.html"><i class="fa-solid fa-laptop-code"></i> Code Playground</a></li>
+                <li><a href="Leaderboard.html"><i class="fa-solid fa-trophy"></i> Leaderboard</a></li>
+                <li><a href="pricing.html"><i class="fa-solid fa-tag"></i> Pricing</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3: Resources & Company -->
+        <div class="footer-links-column">
+            <h4>Company</h4>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="#blog">Engineering Blog</a></li>
+                <li><a href="#careers">Careers <span class="badge-hiring">Hiring</span></a></li>
+                <li><a href="#contact">Contact &amp; Teams</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 4: Support & Docs -->
+        <div class="footer-links-column">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#faq">Help Center &amp; FAQ</a></li>
+                <li><a href="#status"><span class="status-indicator-dot" aria-hidden="true"></span> All Systems Operational</a></li>
+                <li><a href="#docs">Documentation</a></li>
+                <li><a href="#security">Security</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-meta-row">
+        <div class="footer-meta-container">
+            <div class="footer-copyright">
+                &copy; 2026 CodeArena. All rights reserved.
+            </div>
+            <div class="footer-social-matrix">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on Discord"><i class="fa-brands fa-discord"></i></a>
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on X"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+            <div class="footer-legal-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="#cookies">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
