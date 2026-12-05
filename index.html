@@ -1,282 +1,246 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CodeArena - Elite Coding Platform</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="Jannat is a frontend web developer and final-year CIT student crafting responsive, readable user interfaces.">
+  <title>Jannat — Frontend Web Developer</title>
+  <script>
+    const savedTheme = localStorage.getItem("portfolio-theme");
+    document.documentElement.dataset.theme = savedTheme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav-wrap container" aria-label="Main navigation">
+      <a class="brand-lockup" href="#home" aria-label="Jannat, home">
+        <img src="assets/jannat-mark.svg" alt="" width="42" height="42">
+        <span class="brand-name">Jannat<span>.</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <div class="nav-menu" id="primary-nav">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#services">What I do</a>
+        <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme">
+        <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"></path></svg>
+        <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+      </button>
+    </nav>
+  </header>
 
-    <!-- HEADER & NAVBAR -->
-    <header class="main-header">
-        <div class="logo">
-            <a href="#index.html"><i class="fa-solid fa-code"></i> Code<span>Arena</span></a>
+  <main id="main">
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="availability-dot"></span> Jannat · Frontend Web Developer · CIT student</p>
+        <h1>Clean code.<br>Clear ideas.<br><span class="accent-word">Better web.</span></h1>
+        <div class="hero-bottom">
+          <p class="hero-intro">I build sleek, readable, responsive websites with thoughtful UI/UX, modern AI workflows, and clean front-end code.</p>
+          <a class="round-link" href="#work" aria-label="Explore selected work"><span aria-hidden="true">↓</span></a>
         </div>
-        <nav class="navbar">
-            <ul class="nav-links">
-                <li><a href="#index.html" class="active">Home</a></li>
-                <li class="dropdown">
-                    <a href="challenges.html">Challenges <i class="fa-solid fa-chevron-down"></i></a>
-                    <ul class="dropdown-menu">
-                        <li><a href="daily challenges.html">Daily Challenge</a></li>
-                        <li><a href="contests.html">Contests</a></li>
-                        <li><a href="practice.html">Practice</a></li>
-                    </ul>
-                </li>
-                <li class="dropdown">
-                    <a href="#courses">Courses <i class="fa-solid fa-chevron-down"></i></a>
-                    <ul class="dropdown-menu">
-                        <li><a href="web_dev.html">Web Dev</a></li>
-                        <li><a href="python.html">Python</a></li>
-                        <li><a href="DSA.html">DSA</a></li>
-                        <li><a href="AI.html">AI & ML</a></li>
-                    </ul>
-                </li>
-                <li><a href="Leaderboard.html">Leaderboard</a></li>
-                <li><a href="Playground.html">Playground</a></li>
-                <li><a href="community.html">Community</a></li>
-                <li><a href="pricing.html">Pricing</a></li>
-            </ul>
-        </nav>
-        <div class="header-auth">
-           <a href="login.html" >Login / Sign Up</a>
-            <div class="menu-toggle" id="mobile-menu">
-                <i class="fa-solid fa-bars"></i>
-            </div>
+      </div>
+      <div class="hero-art" aria-label="Portrait of a frontend web developer">
+        <div class="portrait-frame">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Portrait placeholder used in Jannat's portfolio">
+          <span class="portrait-caption">A little curiosity goes a long way.</span>
         </div>
-    </header>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <span class="hero-sticker" aria-hidden="true">BUILD<br>FOR<br>PEOPLE <span>✳</span></span>
+        <span class="hero-index">HTML · CSS · JS</span>
+      </div>
+      <div class="hero-marquee" aria-hidden="true">
+        <span>Responsive by default</span><i>✳</i><span>Readable by design</span><i>✳</i><span>Built to perform</span><i>✳</i>
+      </div>
+    </section>
 
-    <!-- MAIN CONTENT CONTAINER -->
-    <main id="main-content">
-        
-        <!-- HERO SECTION -->
-        <section id="home" class="page-section active-section">
-            <div class="hero-container">
-                <div class="hero-text">
-                    <h1>Level Up Your <span class="highlight">Coding Skills</span> Against the World</h1>
-                    <p>Join CodeArena to build, compete, learn, and conquer coding challenges in real-time. The playground is yours.</p>
-                    <div class="hero-buttons">
-                        <button class="btn-primary" onclick="switchPage('playground')">Start Coding Free</button>
-                        <button class="btn-secondary" onclick="switchPage('challenges')">Explore Challenges</button>
-                    </div>
-                </div>
-                <div class="hero-visual">
-                    <div class="code-terminal">
-                        <div class="terminal-header">
-                            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                            <span class="terminal-title">arena_compiler.py</span>
-                        </div>
-                        <pre><code><span class="keyword">def</span> <span class="function">battle_code</span>(user, level):
-    <span class="keyword">print</span>(f<span class="string">"Welcome {user} to Level {level}!"</span>)
-    <span class="keyword">return</span> <span class="keyword">True</span>
-
-battle_code(<span class="string">"You"</span>, <span class="number">99</span>)</code></pre>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CHALLENGES PAGE / PRODUCT CARDS -->
-        <section id="challenges" class="page-section">
-            <div class="section-header">
-                <h2>Active Arenas & Challenges</h2>
-                <p>Choose your battlefield and test your engineering limits.</p>
-            </div>
-            <div class="cards-grid">
-                <div class="card challenge-card">
-                    <div class="card-badge hard">Hard</div>
-                    <h3>Invert Binary Tree</h3>
-                    <p>Classic algorithmic paradigm challenge. Optimize for O(N) time complexity.</p>
-                    <div class="card-meta"><span><i class="fa-solid fa-users"></i> 12.4k Solved</span></div>
-                    <button class="btn-card" onclick="switchPage('playground')">Solve Now</button>
-                </div>
-                <div class="card challenge-card">
-                    <div class="card-badge medium">Medium</div>
-                    <h3>LRU Cache Design</h3>
-                    <p>Design and implement a data structure for Least Recently Used (LRU) cache.</p>
-                    <div class="card-meta"><span><i class="fa-solid fa-users"></i> 24.1k Solved</span></div>
-                    <button class="btn-card" onclick="switchPage('playground')">Solve Now</button>
-                </div>
-                <div class="card challenge-card">
-                    <div class="card-badge easy">Easy</div>
-                    <h3>Two Sum Problem</h3>
-                    <p>Find two numbers such that they add up to a specific target number.</p>
-                    <div class="card-meta"><span><i class="fa-solid fa-users"></i> 95.8k Solved</span></div>
-                    <button class="btn-card" onclick="switchPage('playground')">Solve Now</button>
-                </div>
-            </div>
-        </section>
-
-        <!-- COURSES PAGE -->
-        <section id="courses" class="page-section">
-            <div class="section-header">
-                <h2>Master Premium Masterclasses</h2>
-                <p>Engineered curricula to take you from syntax novice to systems architect.</p>
-            </div>
-            <div class="cards-grid">
-                <div class="card course-card">
-                    <img src="https://unsplash.com" alt="Web Dev">
-                    <div class="course-content">
-                        <h3>Full-Stack Next.js Architect</h3>
-                        <p>Learn concurrent rendering, state distribution, and edge deployments.</p>
-                        <div class="course-price">$149.00</div>
-                        <button class="btn-card" onclick="addToCart('Full-Stack Next.js Architect', 149)">Buy Course</button>
-                    </div>
-                </div>
-                <div class="card course-card">
-                    <img src="https://unsplash.com" alt="Python">
-                    <div class="course-content">
-                        <h3>Advanced Python & Architecture</h3>
-                        <p>Deep dive into async patterns, metaprogramming, and custom decorators.</p>
-                        <div class="course-price">$129.00</div>
-                        <button class="btn-card" onclick="addToCart('Advanced Python & Architecture', 129)">Buy Course</button>
-                    </div>
-                </div>
-                <div class="card course-card">
-                    <img src="https://unsplash.com" alt="DSA">
-                    <div class="course-content">
-                        <h3>Data Structures & Competitive Mastery</h3>
-                        <p>Perfect patterns for graph traversal, dynamic programming, and trees.</p>
-                        <div class="course-price">$199.00</div>
-                        <button class="btn-card" onclick="addToCart('Data Structures & Competitive Mastery', 199)">Buy Course</button>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- LEADERBOARD PAGE -->
-        <section id="leaderboard" class="page-section">
-            <div class="section-header">
-                <h2>Global Arena Standings</h2>
-                <p>Top execution and performance masters of the current arena season.</p>
-            </div>
-            <div class="leaderboard-table-container">
-                <table class="leaderboard-table">
-                    <thead>
-                        <tr>
-                            <th>Rank</th>
-                            <th>Coder</th>
-                            <th>Score</th>
-                            <th>Solved</th>
-                            <th>Badges</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><i class="fa-solid fa-trophy gold"></i> 1</td>
-                            <td><strong>alex_codes</strong></td>
-                            <td>14,890</td>
-                            <td>642</td>
-                            <td><span class="badge-tag">Grandmaster</span></td>
-                        </tr>
-                        <tr>
-                            <td><i class="fa-solid fa-trophy silver"></i> 2</td>
-                            <td><strong>binary_wizard</strong></td>
-                            <td>13,420</td>
-                            <td>590</td>
-                            <td><span class="badge-tag">Master</span></td>
-                        </tr>
-                        <tr>
-                            <td><i class="fa-solid fa-trophy bronze"></i> 3</td>
-                            <td><strong>dev_guru</strong></td>
-                            <td>12,110</td>
-                            <td>512</td>
-                            <td><span class="badge-tag">Master</span></td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
-             <!-- FOOTER  -->
-<footer class="arena-footer" aria-label="Site footer">
-    <div class="footer-container">
-        <!-- Brand & Newsletter -->
-        <div class="footer-brand-column">
-            <div class="footer-logo">
-                <a href="#home"><i class="fa-solid fa-code"></i> Code<span>Arena</span></a>
-            </div>
-            <p class="footer-description">
-                Practice algorithms, compete in timed coding contests, and build real engineering skills in a fast browser environment.
-            </p>
-            <div class="footer-newsletter">
-                <h4>Weekly Engineering Digest</h4>
-                <form class="newsletter-form" id="newsletterForm">
-                    <label for="newsletterEmail" class="sr-only">Email address</label>
-                    <input
-                        id="newsletterEmail"
-                        type="email"
-                        placeholder="you@domain.com"
-                        required
-                        autocomplete="email"
-                    >
-                    <button type="submit" aria-label="Subscribe to newsletter">
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </form>
-                <p class="newsletter-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
-            </div>
+    <section class="work-section section-pad" id="work">
+      <div class="container">
+        <div class="section-heading project-heading">
+          <div class="project-heading-copy">
+            <p class="eyebrow">Selected work <span class="eyebrow-line"></span></p>
+            <h2>Recent projects<span class="accent-word">.</span></h2>
+            <p class="project-intro">A selection of clean, responsive, and AI-powered web interfaces.</p>
+          </div>
         </div>
-
-        <!-- Column 2: Platform -->
-        <div class="footer-links-column">
-            <h4>Platform</h4>
-            <ul>
-                <li><a href="challenges.html"><i class="fa-solid fa-terminal"></i> Challenges &amp; Contests</a></li>
-                <li><a href="#courses"><i class="fa-solid fa-layer-group"></i> Courses</a></li>
-                <li><a href="Playground.html"><i class="fa-solid fa-laptop-code"></i> Code Playground</a></li>
-                <li><a href="Leaderboard.html"><i class="fa-solid fa-trophy"></i> Leaderboard</a></li>
-                <li><a href="pricing.html"><i class="fa-solid fa-tag"></i> Pricing</a></li>
-            </ul>
+        <div class="project-filters" role="group" aria-label="Filter projects">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All projects</button>
+          <button class="filter-button" type="button" data-filter="web-app" aria-pressed="false">Web apps</button>
+          <button class="filter-button" type="button" data-filter="landing-page" aria-pressed="false">Landing pages</button>
+          <button class="filter-button" type="button" data-filter="ai-prototype" aria-pressed="false">AI prototypes</button>
         </div>
-
-        <!-- Column 3: Resources & Company -->
-        <div class="footer-links-column">
-            <h4>Company</h4>
-            <ul>
-                <li><a href="#about">About Us</a></li>
-                <li><a href="community.html">Community</a></li>
-                <li><a href="#blog">Engineering Blog</a></li>
-                <li><a href="#careers">Careers <span class="badge-hiring">Hiring</span></a></li>
-                <li><a href="#contact">Contact &amp; Teams</a></li>
-            </ul>
+        <div class="project-grid">
+          <article class="project-card" data-category="web-app">
+            <div class="project-image image-code-arena">
+              <img class="project-screenshot" src="assets/code-arena.png" alt="Code Arena homepage with coding challenges and a code editor" loading="lazy">
+            </div>
+            <div class="project-details">
+              <span class="project-category">Web app</span>
+              <div class="project-copy"><h3>Code Arena Platform</h3><p>Interactive coding challenges and contests.</p></div>
+              <button class="view-details" type="button" data-title="Code Arena Platform" data-stack="HTML5, CSS3, JavaScript, GitHub" data-description="An interactive coding challenge platform concept featuring single-page view switching, daily challenges, contest discovery, and an authentication interface. Built with responsive layouts to keep the experience clear and usable across screen sizes.">View project <span aria-hidden="true">↗</span></button>
+            </div>
+          </article>
+          <article class="project-card" data-category="web-app">
+            <div class="project-image image-mind-orbit">
+              <img class="project-screenshot" src="assets/mind-orbit.png" alt="Mind Orbit blog homepage with its Orbits of Thought and Logic heading" loading="lazy">
+            </div>
+            <div class="project-details">
+              <span class="project-category">Web app</span>
+              <div class="project-copy"><h3>Mind Orbit Tech Blog</h3><p>A calm, readable home for developer notes.</p></div>
+              <button class="view-details" type="button" data-title="Mind Orbit Tech Blog" data-stack="HTML5, CSS3, JavaScript, Responsive UI" data-description="A minimalist developer blog designed around readable articles, clear typography, and focused note cards. Modular content blocks and single-page anchor navigation make it easy to explore essays, field notes, and the story behind the site.">View project <span aria-hidden="true">↗</span></button>
+            </div>
+          </article>
+          <article class="project-card" data-category="landing-page ai-prototype">
+            <div class="project-image image-blue" aria-hidden="true">
+              <div class="project-ui saas-preview">
+                <span class="saas-orb"></span><span class="saas-brand">NORTHSTAR <i>AI</i></span>
+                <div class="saas-content"><small>YOUR NEXT BIG IDEA, UNBLOCKED</small><h4>Make your<br>work flow.</h4><p>Less busywork. More brilliant work.</p><span class="mini-button">Try it free&nbsp; →</span></div>
+                <div class="saas-side-note">✦&nbsp; YOUR AI WORKSPACE</div>
+              </div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="project-details">
+              <span class="project-category">AI / landing page</span>
+              <div class="project-copy"><h3>AI SaaS Landing Page</h3><p>A focused launch page for a smarter workflow.</p></div>
+              <button class="view-details" type="button" data-title="AI SaaS Landing Page" data-stack="HTML5, CSS3, CSS Grid, AI-assisted prototyping" data-description="A conversion-focused landing page concept for a modern SaaS product. AI-assisted wireframing helped explore directions quickly, while clear messaging, confident calls to action, and responsive CSS Grid layouts guide visitors from first impression to sign-up.">View project <span aria-hidden="true">↗</span></button>
+            </div>
+          </article>
+          <article class="project-card" data-category="landing-page">
+            <div class="project-image image-peach" aria-hidden="true">
+              <div class="project-ui studio-preview">
+                <div class="studio-top"><span>FORM &amp; FIELD</span><span>MENU&nbsp; +</span></div>
+                <div class="studio-tiles"><div class="studio-tile tile-one"><span>01 / BRAND</span><b>Make<br>your mark.</b></div><div class="studio-tile tile-two"><span>02 / DIGITAL</span><b>Make it<br>matter.</b></div></div>
+                <div class="studio-bottom"><span>INDEPENDENT CREATIVE STUDIO</span><span>SCROLL TO EXPLORE&nbsp; ↓</span></div>
+              </div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="project-details">
+              <span class="project-category">Landing page</span>
+              <div class="project-copy"><h3>Modern Agency Portfolio</h3><p>A responsive portfolio for a creative studio.</p></div>
+              <button class="view-details" type="button" data-title="Modern Agency Portfolio" data-stack="HTML5, CSS3, JavaScript, Accessibility" data-description="A responsive creative-studio website concept that brings its work to the front. Smooth scroll reveals, interactive project filtering, and an accessible contact form help visitors move naturally from discovery to conversation.">View project <span aria-hidden="true">↗</span></button>
+            </div>
+          </article>
         </div>
+        <p class="work-footnote"><span>↳</span> Built with care, curiosity, and a focus on the people using it.</p>
+      </div>
+    </section>
 
-        <!-- Column 4: Support & Docs -->
-        <div class="footer-links-column">
-            <h4>Support</h4>
-            <ul>
-                <li><a href="#faq">Help Center &amp; FAQ</a></li>
-                <li><a href="#status"><span class="status-indicator-dot" aria-hidden="true"></span> All Systems Operational</a></li>
-                <li><a href="#docs">Documentation</a></li>
-                <li><a href="#security">Security</a></li>
-            </ul>
+    <section class="about-section section-pad" id="about">
+      <div class="container about-layout">
+        <div class="about-aside">
+          <p class="eyebrow">A bit about me <span class="eyebrow-line"></span></p>
+          <div class="about-photo">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="The same portrait placeholder shown in the hero" loading="lazy">
+            <span>Learning, building, improving.</span>
+          </div>
+          <p class="hand-note">Always learning! <span>↗</span></p>
         </div>
+        <div class="about-main">
+          <h2>Frontend developer crafting <span class="serif-italic">sleek, readable</span> experiences.</h2>
+          <p class="about-body">I’m Jannat, a Frontend Web Developer currently completing my final year in the Diploma of Associate Engineering (CIT). I specialize in crafting polished, readable, and high-converting user interfaces that work beautifully on every screen size.</p>
+          <p class="about-body">I pair clean HTML, CSS, and JavaScript with modern AI workflows and GitHub version control to turn ideas into responsive websites, with performance and maintainability in mind.</p>
+          <div class="about-skills" aria-label="Core skills">
+            <span>HTML5 / CSS3 / JavaScript</span>
+            <span>Responsive Web Design</span>
+            <span>Clean UI/UX Principles</span>
+            <span>AI Website Prototyping</span>
+            <span>Git &amp; GitHub</span>
+            <span>Performance &amp; Readability</span>
+          </div>
+          <a class="text-link" href="#contact">Let’s build something together <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section section-pad" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">What I bring <span class="eyebrow-line"></span></p><h2>Thoughtful details.<br><span class="serif-italic">Solid foundations.</span></h2></div>
+          <p class="section-note">The building blocks I use to make websites feel clear, useful, and polished.</p>
+        </div>
+        <div class="services-list">
+          <article class="service-row"><span class="service-number">01</span><h3>Responsive web design</h3><p>Layouts that adapt smoothly from the smallest phone to the largest desktop.</p><span class="service-symbol" aria-hidden="true">↗</span></article>
+          <article class="service-row"><span class="service-number">02</span><h3>Clean UI/UX principles</h3><p>Readable interfaces with clear hierarchy, intuitive navigation, and purposeful actions.</p><span class="service-symbol" aria-hidden="true">↗</span></article>
+          <article class="service-row"><span class="service-number">03</span><h3>AI website prototyping</h3><p>Modern AI workflows to explore ideas, accelerate wireframes, and iterate thoughtfully.</p><span class="service-symbol" aria-hidden="true">↗</span></article>
+          <article class="service-row"><span class="service-number">04</span><h3>Performance &amp; readability</h3><p>Lean front-end code that loads quickly and stays straightforward to maintain.</p><span class="service-symbol" aria-hidden="true">↗</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow"><span class="availability-dot"></span> Have a good one in mind?</p>
+        <h2>Let’s make<br>something <span class="serif-italic">matter.</span></h2>
+        <a class="contact-button" href="mailto:hello@alexmorgan.design">Tell me about it <span aria-hidden="true">↗</span></a>
+        <p class="contact-small">No pitch deck needed. Just say hello.</p>
+        <span class="contact-spark contact-spark-one" aria-hidden="true">✳</span>
+        <span class="contact-spark contact-spark-two" aria-hidden="true">✳</span>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="project-dialog" aria-labelledby="project-dialog-title" aria-describedby="project-dialog-description">
+    <div class="dialog-content">
+      <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+      <p class="eyebrow">PROJECT OVERVIEW <span class="eyebrow-line"></span></p>
+      <h2 id="project-dialog-title"></h2>
+      <p class="dialog-description" id="project-dialog-description"></p>
+      <div class="dialog-stack-wrap">
+        <h3>Built with</h3>
+        <div class="dialog-stack" id="project-dialog-stack"></div>
+      </div>
+      <a class="contact-button dialog-request" href="mailto:hello@alexmorgan.design">Request a similar website <span aria-hidden="true">↗</span></a>
     </div>
+  </dialog>
 
-    <!-- Bottom Bar -->
-    <div class="footer-meta-row">
-        <div class="footer-meta-container">
-            <div class="footer-copyright">
-                &copy; 2026 CodeArena. All rights reserved.
-            </div>
-            <div class="footer-social-matrix">
-                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on GitHub"><i class="fa-brands fa-github"></i></a>
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                <a href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on Discord"><i class="fa-brands fa-discord"></i></a>
-                <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="CodeArena on X"><i class="fa-brands fa-x-twitter"></i></a>
-            </div>
-            <div class="footer-legal-links">
-                <a href="#privacy">Privacy Policy</a>
-                <a href="#terms">Terms of Service</a>
-                <a href="#cookies">Cookie Policy</a>
-            </div>
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-topline">
+        <span><i></i> THAT’S A WRAP</span>
+        <a href="#home">Back to the top <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="footer-main">
+        <div class="footer-intro">
+          <span class="footer-spark" aria-hidden="true">✳</span>
+          <h2>Good things<br>start with <em>hello.</em></h2>
+          <p>Have an idea taking shape? I’d love to hear what you’re thinking.</p>
+          <a class="footer-email" href="mailto:hello@alexmorgan.design">hello@alexmorgan.design <span aria-hidden="true">↗</span></a>
         </div>
+        <div class="footer-links">
+          <div class="footer-link-group">
+            <h3>Take a look</h3>
+            <a href="#work">Selected work <span aria-hidden="true">↗</span></a>
+            <a href="#about">A bit about me <span aria-hidden="true">↗</span></a>
+            <a href="#services">How I can help <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="footer-link-group">
+            <h3>Find me elsewhere</h3>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+            <a href="mailto:hello@alexmorgan.design">Email <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <a class="brand-lockup footer-brand-lockup" href="#home" aria-label="Jannat, back to home">
+          <img src="assets/jannat-mark.svg" alt="" width="38" height="38">
+          <span class="brand-name">Jannat<span>.</span></span>
+        </a>
+        <p>Curious by nature. Frontend developer by craft.</p>
+        <span>© 2026 Jannat</span>
+      </div>
     </div>
-</footer>
-</main>
-<script src="script.js"></script>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
